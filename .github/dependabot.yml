@@ -7,3 +7,6 @@ updates:
     groups:
       all-cargo:
         patterns: ["*"]
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
